@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>✨ Feliz Aniversário, Vó Maria ✨</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #ffe6f0 0%, #ffd9e8 50%, #f8d5e3 100%);
+    font-family: 'Segoe UI', 'Georgia', 'Times New Roman', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    position: relative;
+  }
+
+  /* Fundo com corações sutis */
+  body::before {
+    content: "❤️ 💖 💗 💓 💕";
+    position: absolute;
+    top: 10px;
+    left: 0;
+    width: 100%;
+    font-size: 60px;
+    color: rgba(255, 100, 130, 0.08);
+    text-align: center;
+    white-space: nowrap;
+    pointer-events: none;
+    letter-spacing: 20px;
+    font-family: monospace;
+    transform: rotate(-5deg);
+  }
+
+  /* Container principal com leveza e sombra elegante */
+  .card {
+    max-width: 750px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(0px);
+    border-radius: 68px 68px 80px 80px;
+    box-shadow: 0 25px 45px rgba(210, 70, 110, 0.25), 0 8px 18px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    animation: floatIn 0.9s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    border: 1px solid rgba(255, 220, 230, 0.8);
+  }
+
+  @keyframes floatIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.96) translateY(35px);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  /* Header decorativo */
+  .hero {
+    background: linear-gradient(135deg, #ffb3c6, #ff8aa8);
+    padding: 40px 25px 30px;
+    text-align: center;
+    position: relative;
+  }
+
+  .hero::after {
+    content: "🌸";
+    font-size: 32px;
+    position: absolute;
+    bottom: -16px;
+    left: 30px;
+    background: #fff0f3;
+    padding: 5px 12px;
+    border-radius: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .hero::before {
+    content: "🌷";
+    font-size: 32px;
+    position: absolute;
+    bottom: -16px;
+    right: 30px;
+    background: #fff0f3;
+    padding: 5px 12px;
+    border-radius: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-shadow: 0 2px 12px rgba(180, 40, 70, 0.4);
+    letter-spacing: -0.5px;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+
+  .sub {
+    font-size: 1.2rem;
+    color: #fff9f0;
+    background: rgba(255, 235, 220, 0.25);
+    display: inline-block;
+    padding: 5px 18px;
+    border-radius: 50px;
+    margin-top: 12px;
+    font-style: italic;
+    backdrop-filter: blur(2px);
+  }
+
+  /* Corpo da carta */
+  .letter-body {
+    padding: 35px 32px 50px;
+    background: #fffef7;
+  }
+
+  /* decoração floral no início */
+  .flower-divider {
+    text-align: center;
+    font-size: 24px;
+    letter-spacing: 8px;
+    color: #f6a7c1;
+    margin-bottom: 20px;
+  }
+
+  .mensagem {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: #2e2c2a;
+    font-weight: 450;
+    text-align: left;
+  }
+
+  .mensagem p {
+    margin-bottom: 1.2rem;
+  }
+
+  .assinatura {
+    margin-top: 35px;
+    text-align: right;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #cd5c5c;
+    border-top: 2px dashed #ffc0d0;
+    padding-top: 22px;
+    font-family: 'Brush Script MT', cursive, 'Segoe UI', serif;
+  }
+
+  .assinatura span {
+    background: #ffeef2;
+    padding: 5px 15px;
+    border-radius: 50px;
+    display: inline-block;
+    font-size: 1.3rem;
+  }
+
+  /* Corações flutuantes (sutil) */
+  .heart-bg {
+    position: fixed;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    font-size: 22px;
+    color: rgba(255, 110, 140, 0.3);
+    text-align: center;
+    z-index: 0;
+  }
+
+  /* Responsivo */
+  @media (max-width: 550px) {
+    .card {
+      border-radius: 42px;
+    }
+    .hero {
+      padding: 30px 15px 25px;
+    }
+    h1 {
+      font-size: 1.9rem;
+    }
+    .letter-body {
+      padding: 28px 20px 40px;
+    }
+    .mensagem {
+      font-size: 1rem;
+    }
+    .assinatura span {
+      font-size: 1.1rem;
+    }
+  }
+
+  /* Detalhe delicado nas palavras */
+  .mensagem strong {
+    color: #d4556e;
+    font-weight: 600;
+  }
+
+  .mensagem em {
+    color: #b86b7e;
+    font-style: italic;
+  }
+
+  /* pequeno brilho */
+  .glow-text {
+    transition: 0.2s;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="hero">
+    <h1>🎂 Feliz Aniversário, Vó Maria 🎈</h1>
+    <div class="sub">✨ Com todo amor do mundo ✨</div>
+  </div>
+
+  <div class="letter-body">
+    <div class="flower-divider">
+      ✿ 🌸 ✿ 🌼 ✿
+    </div>
+
+    <div class="mensagem">
+      <p>💌 <strong>Vó Maria</strong>,</p>
+
+      <p>Hoje o céu parece mais bonito, os pássaros cantam diferente e o cheiro das flores é mais doce… porque é o SEU DIA! 🌟</p>
+
+      <p>Você sempre foi a colcha de retalhos mais quentinha da nossa família: cada pedacinho seu tem uma história, um cuidado, uma oração, um afeto que só você sabe dar. Quando eu penso na infância, lembro do cheirinho do seu café, do seu colo macio e da paciência infinita para escutar meus devaneios. Você é um verdadeiro anjo de saia, vó. 👵🏻💗</p>
+
+      <p>Não existem palavras no mundo para descrever a gratidão que sinto. Em cada abraço seu, aprendi o significado de <em>acolhimento</em>. Em cada conselho, encontrei sabedoria. E no seu sorriso sincero, vi que o amor de verdade mora nos pequenos gestos do dia a dia. 🥰</p>
+
+      <p>Que neste novo ano de vida, Deus lhe conceda saúde de sobra, alegria pra compartilhar, energia pra dançar até cansar (mesmo que seja uma valsinha na cozinha) e muitos e muitos motivos para sorrir. Você merece o universo e mais um pouco! 🌷💫</p>
+
+      <p>Obrigada por ser essa fortaleza de amor, por nunca medir esforços para ver a família unida e por ser luz onde quer que passe. Que sua fé continue inabalável e que cada amanhecer te traga a certeza de que você é uma pessoa rara, insubstituível e eternamente amada.</p>
+
+      <p>Comemore muito, aproveite cada abraço, cada ligação, cada bolo com vela acesa – porque você é motivo de festa para todos nós! 🎉🥳</p>
+
+      <p>Fica aqui, guardado dentro de mim, o eterno "eu te amo" que cresce mais a cada dia. Você é meu orgulho, minha raiz, meu exemplo de mulher guerreira e carinhosa.</p>
+    </div>
+
+    <div class="assinatura">
+      <span>✨ Com amor infinito, seu neto (que te ama demais) ✨<br>❤️ Feliz aniversário, Vó Maria! ❤️</span>
+    </div>
+  </div>
+</div>
+
+<div class="heart-bg">
+  💖  💕  💗  💓  💝  💘
+</div>
+
+</body>
+</html>
